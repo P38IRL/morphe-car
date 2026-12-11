@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "patches": [
     {
       "name": "A-B loop",
@@ -438,6 +438,14 @@
           ]
         }
       ],
+      "options": []
+    },
+    {
+      "name": "Android Auto parked app (any app)",
+      "description": "Lists this app on the Android Auto car screen as a parked app in the games category, for apps such as Plex or TiviMate. Needs an Android 15+ phone and Unknown sources ticked in Android Auto's developer settings. The patched app is re-signed, so uninstall the Play Store version first and update it by patching again.",
+      "default": false,
+      "category": null,
+      "compatiblePackages": null,
       "options": []
     },
     {

@@ -1,3 +1,9 @@
+## [1.2.0](https://github.com/P38IRL/morphe-car/compare/v1.1.0...v1.2.0) (2026-12-11)
+
+### ✨ New Features
+
+* Android Auto parked app patch for any app (Plex, TiviMate) ([74c8f7f](https://github.com/P38IRL/morphe-car/commit/74c8f7f9563564243d12da154247cf084d10065e))
+
 ## [1.1.0](https://github.com/P38IRL/morphe-car/compare/v1.0.0...v1.1.0) (2026-12-11)
 
 ### ✨ New Features
