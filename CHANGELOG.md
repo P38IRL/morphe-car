@@ -1,3 +1,9 @@
+## [1.1.0](https://github.com/P38IRL/morphe-car/compare/v1.0.0...v1.1.0) (2026-12-11)
+
+### ✨ New Features
+
+* Full Morphe Patches 2.5.0 with YouTube listed on Android Auto as a parked game ([e2a7ffb](https://github.com/P38IRL/morphe-car/commit/e2a7ffbd7755823529cd179a4aff8f326ed19eed))
+
 ## [2.5.0](https://github.com/MorpheApp/morphe-patches/compare/v2.4.0...v2.5.0) (2026-12-04)
 
 ### ✨ New Features

@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "2.5.0",
+  "version": "1.1.0",
   "patches": [
     {
       "name": "A-B loop",
@@ -442,7 +442,7 @@
     },
     {
       "name": "Android Auto parked app mode",
-      "description": "Declares YouTube a parked video app, so Android Auto (early access only) and DriveDeck (available now) list it on the car screen by themselves. Android Auto still needs Unknown sources in its developer settings for a patched app.",
+      "description": "Declares YouTube a parked app in the games category, so Android Auto lists it on the car screen without Google's early access (Android 15+ phone). Android Auto still needs Unknown sources in its developer settings for a patched app.",
       "default": true,
       "category": null,
       "compatiblePackages": [
