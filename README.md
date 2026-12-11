@@ -13,7 +13,9 @@ Needs an Android 15+ phone. Android Auto only opens the app while the car is par
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
+> **[v1.0.0](https://github.com/P38IRL/morphe-car/releases/tag/v1.0.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**1 patch** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
-#### The patch list is generated when the first release is created.
-
+| # | App | Patches | Version | Package |
+|---|---|---|---|---|
+| 1 | [**YouTube**](PATCHES.md#youtube-comgoogleandroidyoutube) | 1 | `21.35.448` | [`com.google.android.youtube`](https://play.google.com/store/apps/details?id=com.google.android.youtube) |
 <!-- PATCHES_END -->
